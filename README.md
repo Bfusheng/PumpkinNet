@@ -21,6 +21,15 @@ The annotated 0829 and 0831 acquisition batches are available as full-resolution
 
 The released batches include source plants from the study's training, validation and test sets. Keep source plants disjoint when creating new evaluation splits.
 
+### Viewing labels in CloudCompare
+
+Each vertex stores its class ID in the `uchar label` property. CloudCompare can color the points from this scalar field.
+
+1. Open a PLY from the extracted archive. In the import dialog, under **Scalar fields**, click **Add** and choose `vertex - label`.
+2. Click **Apply**. Select the cloud and set `label` as the active scalar field in **Properties**. Enable scalar-field display to see the three classes.
+
+Use the class IDs under [Input format](#input-format) to interpret the colors. [CloudCompare scalar-field display documentation](https://www.cloudcompare.org/doc/wiki/index.php/Entity_properties#Scalar_field_display_parameters_editor)
+
 ## Input format
 
 Use your own point clouds in PLY format with XYZ coordinates in millimetres. Labeled files need a per-vertex label field. Unlabeled files contain XYZ only.
