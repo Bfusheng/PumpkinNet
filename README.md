@@ -10,6 +10,17 @@ PumpkinNet segments seedling point clouds into SoilPot, Stem and Leaf using XYZ 
 | `configs/pumpkinnet.py` | Single-GPU setup for user-supplied data |
 | `train.py` | Semi-supervised training entry point with an optional user-supplied initializer |
 
+## Dataset downloads
+
+The annotated 0829 and 0831 acquisition batches are available as full-resolution PLY archives. Each archive preserves all points in their original order, double-precision XYZ coordinates in millimetres and the original per-point `label`. [Dataset release](https://github.com/Bfusheng/PumpkinNet/releases/tag/data-0829-0831)
+
+| Batch | Annotated PLY files | Points | Download |
+| --- | ---: | ---: | --- |
+| 0829 | 84 | 160,793,215 | [ZIP (1.68 GiB)](https://github.com/Bfusheng/PumpkinNet/releases/download/data-0829-0831/PumpkinNet_0829_full_resolution.zip) |
+| 0831 | 72 | 154,857,711 | [ZIP (1.57 GiB)](https://github.com/Bfusheng/PumpkinNet/releases/download/data-0829-0831/PumpkinNet_0831_full_resolution.zip) |
+
+The released batches include source plants from the study's training, validation and test sets. Keep source plants disjoint when creating new evaluation splits.
+
 ## Input format
 
 Use your own point clouds in PLY format with XYZ coordinates in millimetres. Labeled files need a per-vertex label field. Unlabeled files contain XYZ only.
